@@ -1,0 +1,27 @@
+# Build output directories (Essential to ignore)
+Debug/
+Release/
+build/
+
+# Compiled object files and binaries
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.su
+
+# Eclipse/STM32CubeIDE local/temporary files
+*.launch
+.metadata/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
